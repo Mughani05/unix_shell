@@ -1,0 +1,20 @@
+/*
+ * mysh.h — shared declarations (create this file in Phase 5)
+ *
+ * Suggested contents:
+ *   - #ifndef MYSH_H / #define MYSH_H guards
+ *   - PROMPT string constant
+ *   - Function declarations for parser, exec, builtins
+ *
+ * Guide: docs/phase-5-builtins.md
+ *
+ * This file is a placeholder. Delete it and create your own when you reach Phase 5,
+ * or rename/remove if you prefer to start fresh.
+ */
+
+#ifndef MYSH_H
+#define MYSH_H
+
+/* TODO: add your declarations in Phase 5 */
+
+#endif /* MYSH_H */

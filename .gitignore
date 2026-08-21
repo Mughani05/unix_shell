@@ -1,0 +1,26 @@
+# Build artifacts
+mysh
+*.o
+*.out
+a.out
+*.dSYM/
+
+# Experiment builds
+experiments/**/build/
+experiments/**/*.o
+experiments/**/a.out
+
+# Test output
+tests/output/
+tests/tmp/
+*.log
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.swp
+*~
+
+# Redirection test files (created during shell testing)
+out.txt
+log.txt
